@@ -1,0 +1,8 @@
+{
+  "name": "work-tracker-reminders",
+  "description": "Sends Work Tracker's clock reminders to your phone, 5 minutes before each one",
+  "private": true,
+  "type": "module",
+  "scripts": { "deploy": "wrangler deploy", "dev": "wrangler dev", "test": "node --test test/*.test.js" },
+  "devDependencies": { "wrangler": "^4.0.0" }
+}

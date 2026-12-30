@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Work Tracker</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; manifest-src 'self'; worker-src 'self' blob:; img-src 'self' blob: data:; connect-src 'self' data: https://*.workers.dev; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Work Tracker">
+<meta name="theme-color" content="#1238b8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="app.css">
+</head><body>
+<div id="app">
+<button id="note" aria-live="assertive"></button>
+<main id="main"></main>
+<nav id="nav" aria-label="App sections"></nav>
+</div>
+<dialog id="sheet"></dialog>
+<input type="file" id="pickfile" multiple hidden accept="image/*,application/pdf,.pdf,.docx,.txt,.csv,.ics,.html">
+<script src="reader.js"></script>
+<script src="push.js"></script>
+<script src="app.js"></script>
+</body></html>

@@ -1,0 +1,4 @@
+tesseract.js 5.1.1 and tesseract.js-core: Apache-2.0 (tesseract-worker.js has one small fix, see reader.js)
+Tesseract language data (eng, spa): Apache-2.0
+pdf.js 3.11.174: Apache-2.0
+JSZip 3.10.1: MIT
